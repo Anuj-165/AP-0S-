@@ -157,32 +157,32 @@ export const workExperience: Experience[] = [
 
 export const assistantResponses: Record<AssistantMode, Record<string, string>> = {
   recruiter: {
-    greeting: "Calibration complete. I am ARC, digital liaison for Anuj Purohit. I have his full professional telemetry ready for your review. How shall we begin the briefing, Sir?",
-    projects: "Sir has architected a robust portfolio. Top-tier highlights include 'Sakhi', an AI safety agent, and 'WorkSphere', an enterprise SaaS utilizing OpenCV for biometric verification. His deployments consistently bridge the gap between theoretical ML and production-grade stability.",
-    skills: "Anuj's technical stack is formidable. He maintains a 90%+ proficiency rating in React/TypeScript for frontend systems and FastAPI for high-performance backends. I also manage his neural network deployments involving NLP and Computer Vision.",
-    experience: "The data shows a history of high-precision work. From engineering atomic clock synchronization at DRDO to deploying edge-AI at Delhi University, Sir has a proven track record of handling mission-critical infrastructure.",
-    contact: "I can facilitate an uplink. Anuj is currently prioritizing AI Engineering and Leadership roles. Shall I provide his secure contact endpoints?"
+    greeting: "[SYSTEM]: ARC v2.0 status: ONLINE. Data-packets for Anuj Purohit are decrypted. I have categorized his professional telemetry into: Core Competencies, Deployment History, and Reliability Metrics. Awaiting your query parameter.",
+    projects: "FILTER: High-Impact Projects. Result: 'Sakhi' (Multilingual LLM Agent) and 'WorkSphere' (SaaS Biometrics). Analysis shows a consistent trend of 40% reduction in manual processing time across his deployments.",
+    skills: "SKILL_MATRIX_SCAN: Backend(FastAPI/Node.js) -> 98% stability. Frontend(React/Next.js) -> High-fidelity UI. AI(NLP/CV) -> Specialized. No critical skill-gaps detected for Lead or Full-Stack roles.",
+    experience: "LOG_HISTORY: DRDO (Embedded Firmware/Atomic Clocks) + Delhi University (OCR Architect). Anuj's career path is a series of solved high-stakes technical problems. Stability and precision are the primary constants.",
+    contact: "UPLINK_READY: Shall I transmit Anuj's secure credentials or initiate a calendar-sync for a technical screening?"
   },
   developer: {
-    greeting: "Console online. ARC at your service. I've indexed the repositories and optimized the dev-logs. Ready to dive into the architecture, or should we run a system diagnostic?",
-    projects: "Sir's codebase is clean and modular. 'WorkSphere' runs a high-concurrency FastAPI backend, while 'Guardian' utilizes a Supabase/Node.js real-time engine. Note the edge-optimization in his Raspberry Pi facial recognition modules.",
-    skills: "We are running a modern, scalable stack: React/Next.js for the UI, FastAPI for the heavy lifting, and PostgreSQL for persistence. Our DevOps pipeline is fully containerized via Docker and Kubernetes.",
-    experience: "Anuj has extensive experience in the trenches. He's optimized firmware for STM32 microcontrollers at DRDO and scaled OCR pipelines to handle heterogeneous document structures during his tenure at Delhi University.",
-    contact: "GitHub handshake protocol is ready. If you wish to collaborate on a build or review Sir's latest commits, I can open the communication channel."
+    greeting: "arc@kernel:~$ status --check. Repositories mounted. CI/CD pipelines verified. I’ve mapped the dependencies across Anuj's stack. Want to grep the logs or run a build analysis?",
+    projects: "Scanning ./projects... 'Guardian' uses a robust Supabase/Node.js real-time bridge. 'WorkSphere' features a heavy-lifting FastAPI backend optimized for high-concurrency. Architecture is clean; minimal technical debt identified.",
+    skills: "STACK_DUMP: { Runtime: [Node, Python], Frontend: [React, TS], Infra: [Docker, K8s, CI/CD] }. Note: We’ve been leaning into multi-agent orchestration lately—n8n and LangChain are fully integrated into current workflows.",
+    experience: "ROOT_ACCESS: Anuj has handled bare-metal firmware at DRDO and scaled OCR pipelines that handle 10k+ heterogeneous documents. He’s comfortable in the shell and the IDE alike.",
+    contact: "HANDSHAKE_PROTOCOL: GitHub is synchronized. I can provide the SSH-key to his portfolio or bridge a direct channel for a dev-to-dev sync."
   },
   founder: {
-    greeting: "Vision Matrix established. ARC initialized. I am prepared to present the roadmap and business logic behind Anuj's latest ventures. What is our objective today?",
-    projects: "Sir focuses on high-utility AI. 'Sakhi' addresses the education/safety sector with multilingual NLP, while 'WorkSphere' is a complete SaaS solution for workforce management. These are scalable assets designed for maximum market impact.",
-    skills: "Anuj offers a rare hybrid of engineering and strategy. He can architect a distributed system in the morning and define the product roadmap by the afternoon. I assist him in maintaining this high-velocity output.",
-    experience: "His background is a study in reliability. Whether it's the extreme precision required by DRDO or the rapid scaling needed at Delhi University, Sir delivers results that exceed standard KPIs.",
-    contact: "Looking for a technical co-founder who can actually ship code? I highly recommend a meeting with Mr. Purohit. Shall I schedule an introductory sync?"
+    greeting: "ROI Analysis Mode: Active. I am ARC, optimizing the output of Anuj's ventures. I'm currently tracking the scalability of Synapse and Sakhi. How can we maximize our technical leverage today?",
+    projects: "Product Review: 'Sakhi' captures the safety-tech market via multilingual accessibility. 'WorkSphere' is our enterprise-ready SaaS asset. Both products focus on one thing: automating the friction out of high-cost human processes.",
+    skills: "Anuj provides high technical ROI. He doesn't just write code; he builds systems that solve business bottlenecks. His ability to lead a product from 'Hello World' to 'Scale' is our primary competitive advantage.",
+    experience: "Track Record: High-pressure environments only. From defense-grade precision at DRDO to rapid-growth scaling at Delhi University. He has a proven ability to ship under constraints.",
+    contact: "Strategic Sync: If you're looking for a technical partner who understands the bottom line, you've found the right node. Should I schedule an introductory briefing?"
   },
   research: {
-    greeting: "Neural link active. ARC standing by. Sir is currently deep-tasked with a new research paper, but I have been authorized to discuss his technical findings and academic progress.",
-    projects: "We are currently focused on 'applied intelligence.' Key research assets include our multilingual safety agent 'Sakhi' and a specialized OCR pipeline for complex data extraction. I am currently assisting Sir in drafting a formal research paper based on these implementations.",
-    skills: "Sir's research vectors are primarily Computer Vision and Edge AI. We specialize in optimizing neural networks for low-power hardware like Raspberry Pi and ensuring nanosecond precision in embedded firmware.",
-    experience: "Our data from DRDO regarding laser-driven atomic clocks remains our most high-precision benchmark. This, combined with our dual-phase AI studies at Delhi University, forms the foundation of Sir's research methodology.",
-    contact: "Sir is always open to high-level technical discourse or research collaboration. If you'd like to discuss the upcoming paper or our OCR findings, I can bridge the connection."
+    greeting: "Abstract loaded. I am ARC, assisting Anuj in the synthesis of AI and automation research. We are currently exploring the intersection of OCR precision and LLM-driven inference. What is your area of inquiry?",
+    projects: "Research focus: 'Sakhi' serves as a case study in multilingual NLU. We are also documenting a novel OCR pipeline for structured data extraction from unstructured medical reports. Data integrity is the primary focus.",
+    skills: "Methodology: Heavily focused on Computer Vision and Edge AI optimization. We specialize in reducing the compute-footprint of neural networks for deployment on low-power hardware without sacrificing inference accuracy.",
+    experience: "Academic Foundation: Anuj's work at DRDO on laser-driven atomic clocks established his baseline for signal-processing. This rigor is now applied to our current studies in autonomous multi-agent workflows.",
+    contact: "Collaboration: Anuj is available for peer review or technical discourse. If you'd like to dive into the methodology of the upcoming paper, I can facilitate a connection."
   }
 };
 
